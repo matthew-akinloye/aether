@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "name": "Aether Rituals",
+    "motto": "Silence, distilled.",
+    "tagline": "Scent for the solitary creative."
+  },
+  "backstory": {
+    "title": "The Art of Solitude",
+    "content": "Aether was born in the quiet hours between 2 AM and sunrise. Founded by a burned-out art director who found sanctuary in scent, we create vessels and rituals for those who do their best work when the world is asleep. Our scents aren't just vibrations in the air—they are anchors for the wandering mind.",
+    "founder": "Marcus Vane"
+  },
+  "products": [
+    {
+      "id": "void-ash",
+      "name": "Void & Ash",
+      "subtitle": "Incense Sticks",
+      "description": "Notes of damp earth, cold stone, and forgotten libraries. Designed for deep focus sessions.",
+      "price": "$38",
+      "imagePrompt": "Minimalist high-end incense stick bundle on a warm ash grey background, subtle violet smoke, cinematic lighting, shallow depth of field, premium aesthetic",
+      "assets": "/assets/a.jpg"
+    },
+    {
+      "id": "nocturne-kit",
+      "name": "Nocturne Ritual Kit",
+      "subtitle": "Ceramic + Sand",
+      "description": "A hand-cast obsidian bowl and silver-threaded sand. A physical totem for your nightly transition.",
+      "price": "$120",
+      "imagePrompt": "Minimalist obsidian ceramic incense bowl on a dark textured surface, silver sand inside, soft fog in background, moody, luxury product photography",
+      "assets": "/assets/b.jpg"
+    },
+    {
+      "id": "lunar-fog",
+      "name": "Lunar Fog",
+      "subtitle": "Essential Oil",
+      "description": "A distilled essence of moonflower and driftwood. For when words fail and only intuition remains.",
+      "price": "$45",
+      "imagePrompt": "Minimalist dark glass dropper bottle labeled Lunar Fog, placed on a slab of stone, misty atmospheric background, violet lighting accents, professional product shot",
+      "assets": "/assets/c.jpg"
+    }
+  ],
+  "footer": {
+    "copyright": "© 2024 Aether Rituals. All rights reserved.",
+    "links": ["Journal", "Stockists", "Rituals", "Privacy"]
+  }
+}

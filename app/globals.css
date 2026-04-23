@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0B0B0F;
+  --foreground: #D6CFC7;
+  --accent: #6E5FEC;
+  --ash: #D6CFC7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-ash: var(--ash);
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass {
+  background: rgba(214, 207, 199, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(214, 207, 199, 0.1);
+}
+
+.fog-gradient {
+  background: radial-gradient(circle at 50% 50%, rgba(110, 95, 236, 0.08) 0%, transparent 70%);
+}
+
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  opacity: 0.02;
+  z-index: 50;
+  pointer-events: none;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+}
+
+@keyframes slow-pan {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-slow-pan {
+  animation: slow-pan 20s ease infinite;
+}
